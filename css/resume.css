@@ -47,7 +47,7 @@ font-size: 12px;
         .skn-slo2 .sectiontitle{position:relative;display:inline-block;border-radius:2px;letter-spacing:0.095em;word-wrap:break-word}
         .skn-slo2 .sectiontitle:before{content:'';position:absolute;width:100%;left:0;top:0;opacity:0.05;background:#050505;height:100%}
 		.skn-slo2 .heading{text-transform:uppercase;font-weight:700;position:relative;font-family:'Roboto Slab'}
-		.skn-slo2 .summ-sec{text-align:center;font-family:'Roboto Slab';font-weight:400;color:#909090}	
+		.skn-slo2 .summ-sec{text-align:left;font-family:'Roboto Slab';font-weight:400;color:#909090}
 		.skn-slo2 .date-txt{border-radius:2px;color:#fff;position:relative;padding:2px 6px;display:inline-block;background:#909090;margin-bottom:5px;letter-spacing:0.08em}
 		.skn-slo2 .description-list li:nth-last-child(1),.skn-slo2 .description-list li:nth-last-child(2),.skn-slo2 .refernces-list .ico-txt:last-child{margin-bottom:0}
 		.skn-slo2 .expr-sec ul:empty,.skn-slo2 .cmn-sec ul,.skn-slo2 .award-sec ul{margin:0}
